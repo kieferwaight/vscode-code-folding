@@ -1,22 +1,23 @@
 {
-    "name": "vscode-extension-template",
-    "displayName": "VSCode Extension Template",
-    "description": "A VSCode Extension Template",
+    "name": "code-folding",
+    "displayName": "Code Folding",
+    "description": "VS Code Extension: Provides custom code folding strategies.",
     "version": "0.0.1",
     "icon": "images/icon.png",
     "publisher": "kieferwaight",
     "repository": {
         "type": "git",
-        "url": "https://github.com/kieferwaight/vscode-extension-template.git"
+        "url": "https://github.com/kieferwaight/vscode-code-folding.git"
     },
     "engines": {
         "vscode": "^1.103.0"
     },
     "categories": [
-        "Other"
+        "Formatters"
     ],
     "keywords": [
-        "vscode"
+        "vscode",
+        "fold"
     ],
     "activationEvents": [
         "onStartupFinished"
@@ -40,8 +41,8 @@
         "test": "node ./out/test/runTest.js"
     },
     "devDependencies": {
-        "@types/glob": "^8.1.0",
-        "@types/mocha": "^10.0.10",
+        "@types/glob": "^8.0.0",
+        "@types/mocha": "^10.0.1",
         "@types/node": "16.x",
         "@types/vscode": "^1.103.0",
         "@typescript-eslint/eslint-plugin": "^5.45.0",
@@ -51,6 +52,7 @@
         "glob": "^8.1.0",
         "mocha": "^10.8.2",
         "prettier": "^2.8.8",
+        "sharp": "^0.34.3",
         "typescript": "^4.9.3"
     }
 }

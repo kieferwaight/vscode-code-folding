@@ -1,6 +1,7 @@
 import * as vscode from "vscode"
 import { out, outputChannel } from "./output"
 import { Settings } from "./configuration"
+import jsonHeadersFoldingProvider from "./headersFoldingProvider"
 
 // Keep track of all disposables to clean up properly on deactivation
 const subscriptions: vscode.Disposable[] = []
@@ -19,6 +20,7 @@ export function activate(context: vscode.ExtensionContext) {
         // vscode.commands.registerCommand('your-extension.command', () => {
         //     vscode.window.showInformationMessage('Hello from your extension!');
         // })
+        jsonHeadersFoldingProvider
     )
 
     // Add all subscriptions to the extension context

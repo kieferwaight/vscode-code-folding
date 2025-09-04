@@ -1,6 +1,6 @@
-# VSCode Extension Template
+# VSCode Code Folding
 
-A comprehensive template for creating VSCode extensions with TypeScript, featuring a modular architecture, development tools, and best practices.
+A Code Folding extension for vscode
 
 ## 🚀 Quick Start
 
